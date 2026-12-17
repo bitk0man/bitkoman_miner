@@ -1,0 +1,56 @@
+bitkoman Miner — Proprietary License Agreement
+Copyright (c) 2026 bitk0man (github.com/bitk0man). All rights reserved.
+
+This is proprietary, closed-source software. It is NOT open source and is
+NOT licensed under any OSI-approved license. By downloading, installing, or
+running the Software you agree to the terms below. If you do not agree, do
+not use the Software.
+
+1. GRANT OF USE
+   You are granted a free, non-exclusive, non-transferable, revocable license
+   to download and run the compiled bitkoman binaries (the "Software") for the
+   sole purpose of cryptocurrency mining on hardware that you own or are
+   authorized to operate.
+
+2. DEVELOPER FEE
+   The Software mines to the developer's wallet for a small, openly disclosed
+   share of mining time (the "developer fee", 5%). The fee is shown in the
+   miner's log at runtime. You agree not to block, redirect, disable, reduce,
+   or otherwise interfere with the developer fee by any means, including
+   firewalling, patching, or tampering with the Software.
+
+3. RESTRICTIONS. You may NOT:
+   a) reverse engineer, decompile, disassemble, or otherwise attempt to derive
+      or reconstruct the source code of the Software;
+   b) modify, adapt, patch, translate, or create derivative works of the
+      Software;
+   c) sell, rent, lease, sublicense, or otherwise distribute the Software for a
+      fee;
+   d) remove or alter any copyright notice, this license, or the developer fee;
+   e) use the Software for any unlawful purpose or on hardware you are not
+      authorized to use.
+
+4. REDISTRIBUTION
+   You may share the original, unmodified Software free of charge, provided
+   this license and all notices remain intact. Any other redistribution
+   requires the author's prior written permission.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. Mining places heavy load on hardware and may cause wear,
+   instability, increased power consumption, overheating, or data loss. You
+   use the Software entirely at your own risk.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DAMAGES WHATSOEVER
+   (INCLUDING, WITHOUT LIMITATION, LOST COINS OR REVENUE, HARDWARE DAMAGE,
+   DOWNTIME, OR LOSS OF DATA) ARISING FROM OR RELATED TO THE USE OF, OR
+   INABILITY TO USE, THE SOFTWARE.
+
+7. TERMINATION
+   This license terminates automatically and immediately if you breach any of
+   its terms. Upon termination you must stop using and delete all copies of
+   the Software.
+
+All rights not expressly granted herein are reserved by the author.
+Contact: https://github.com/bitk0man

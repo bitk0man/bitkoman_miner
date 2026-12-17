@@ -1,0 +1,29 @@
+# --- Сгенерированное во время работы / runtime-generated ---
+tune_cache.json
+*.log
+logs/
+
+# --- Личные настройки запуска / personal run configs ---
+# (start.bat в репозитории содержит только плейсхолдер кошелька;
+#  сюда попадают твои локальные копии с реальным WALLET)
+start.local.bat
+*.local.bat
+config.local.*
+
+# --- Сборка / build artifacts ---
+build/
+dist/
+target/
+*.obj
+*.o
+*.pdb
+*.lib
+*.exp
+*.tmp
+
+# --- Мусор ОС и редакторов / OS & editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
