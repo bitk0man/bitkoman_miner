@@ -18,8 +18,8 @@ RinCoin использует алгоритм **RinHash**: цепочка **BLAK
 
 ## Как скачать и запустить
 
-1. Нажми синюю кнопку **Code** вверху страницы → **zip** (в блоке «Download source code»). Скачается архив со всеми файлами.
-   Или скачай по отдельности: [`bitkoman.exe`](https://gitlab.com/bitkoman-group/bitkoman_miner/-/raw/main/bitkoman.exe?inline=false) и [`start.bat`](https://gitlab.com/bitkoman-group/bitkoman_miner/-/raw/main/start.bat?inline=false).
+1. Нажми зелёную кнопку **Code** вверху страницы → **Download ZIP**. Скачается архив со всеми файлами.
+   Или скачай по отдельности: [`bitkoman.exe`](https://github.com/bitk0man/bitkoman_miner/raw/main/bitkoman.exe) и [`start.bat`](https://github.com/bitk0man/bitkoman_miner/raw/main/start.bat).
 2. Распакуй архив в любую папку. Рядом должны лежать `bitkoman.exe` и `start.bat`.
 3. Открой `start.bat` в блокноте и впиши **свой** кошелёк RIN в строку `WALLET`.
 4. Запусти `start.bat`.
@@ -28,13 +28,13 @@ RinCoin использует алгоритм **RinHash**: цепочка **BLAK
 
 ### Настройки (в `start.bat`)
 
-| Параметр | Назначение                                                        |
+| Параметр | Назначение |
 |----------|-------------------------------------------------------------------|
-| `WALLET` | твой кошелёк RIN для выплат                                        |
-| `WORKER` | имя воркера                                                        |
-| `POOL`   | пул `host:port` (по умолчанию `eu.rplant.xyz:17148`)              |
-| `CHUNK`  | `auto` (авто-подбор) или число                                    |
-| `EXTRA`  | доп. флаги: `--no-tls`, `--devices 0,1`, `--batch 32768`, `--hpg 8` |
+| `WALLET` | твой кошелёк RIN для выплат |
+| `WORKER` | имя воркера |
+| `POOL` | пул `host:port` (по умолчанию `eu.rplant.xyz:17148`) |
+| `CHUNK` | `auto` (авто-подбор) или число |
+| `EXTRA` | доп. флаги: `--no-tls`, `--devices 0,1`, `--batch 32768`, `--hpg 8` |
 
 ## Дев-фи (комиссия разработчика)
 
@@ -75,8 +75,8 @@ The work size (`CHUNK`) is tuned automatically and cached in `tune_cache.json`.
 
 ## How to download and run
 
-1. Click the blue **Code** button at the top of the page → **zip** (under "Download source code"). You get an archive with all files.
-   Or download them separately: [`bitkoman.exe`](https://gitlab.com/bitkoman-group/bitkoman_miner/-/raw/main/bitkoman.exe?inline=false) and [`start.bat`](https://gitlab.com/bitkoman-group/bitkoman_miner/-/raw/main/start.bat?inline=false).
+1. Click the green **Code** button at the top of the page → **Download ZIP**. You get an archive with all files.
+   Or download them separately: [`bitkoman.exe`](https://github.com/bitk0man/bitkoman_miner/raw/main/bitkoman.exe) and [`start.bat`](https://github.com/bitk0man/bitkoman_miner/raw/main/start.bat).
 2. Extract the archive to any folder. `bitkoman.exe` and `start.bat` must be next to each other.
 3. Open `start.bat` in a text editor and put **your own** RIN wallet in the `WALLET` line.
 4. Run `start.bat`.
@@ -85,13 +85,13 @@ Only `start.bat` and `bitkoman.exe` are needed in the folder.
 
 ### Settings (in `start.bat`)
 
-| Field    | Meaning                                                           |
+| Field | Meaning |
 |----------|-------------------------------------------------------------------|
-| `WALLET` | your RIN payout wallet                                            |
-| `WORKER` | worker name                                                       |
-| `POOL`   | pool `host:port` (default `eu.rplant.xyz:17148`)                 |
-| `CHUNK`  | `auto` (auto-tune) or a number                                    |
-| `EXTRA`  | extra flags: `--no-tls`, `--devices 0,1`, `--batch 32768`, `--hpg 8` |
+| `WALLET` | your RIN payout wallet |
+| `WORKER` | worker name |
+| `POOL` | pool `host:port` (default `eu.rplant.xyz:17148`) |
+| `CHUNK` | `auto` (auto-tune) or a number |
+| `EXTRA` | extra flags: `--no-tls`, `--devices 0,1`, `--batch 32768`, `--hpg 8` |
 
 ## Developer fee
 
@@ -109,3 +109,19 @@ Proprietary, **closed-source** software, © 2026 bitk0man. Running the binary fo
 
 ---
 Author: [github.com/bitk0man](https://github.com/bitk0man)
+
+<br>
+
+---
+
+## 💜 Поддержать разработку / Donate
+
+Если майнер оказался полезен — можно поддержать разработку (добровольно, отдельно от дев-фи):
+
+**EVM — ETH, USDT (ERC-20), BNB (BEP-20), Polygon (POL):**
+
+```
+0xb394b7B5dcD226e169aDaa5deB2A399F801E93bb
+```
+
+> ⚠️ Адрес работает только в EVM-сетях. USDT в сети TRON (TRC-20) на этот адрес слать нельзя. / EVM networks only — do not send TRON (TRC-20) here.
